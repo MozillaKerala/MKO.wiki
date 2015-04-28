@@ -4,5 +4,42 @@ In NodeJS, there is not much configuring to running node. But node is not effici
 
 Thus here we will run node in PORT 8080 and we will configure Nginx to bypass PORT 80 to PORT 8080 with CNAME given under parked domain.
 
-**Note : <domain_name> is to be replaced with your domain name. Eg: mozillakerala_org**
+**Note : `<domain_name>` is to be replaced with your own domain name. Eg: mozillakerala_org**
 
+Following is the nginx setup for your domain / subdomain
+
+`# mkdir -p /srv/www/<domain_name>/subdomains/mko/`
+
+`# mkdir -p /srv/nginx/`
+
+`# chmod -R 755 /srv/`
+
+`# chown -R user:nginx /srv/www/`
+
+`# vim /srv/nginx/mko_<domain_name>.conf`
+
+Following should be the content of file opened by above command
+```
+server {
+    listen 80;
+    server_name dev.<domain_name>;
+    include /etc/nginx/default.d/*.conf;
+    location / {
+        proxy_pass http://localhost:8080;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgarde';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+    location /assets {
+        root   /srv/www/<domain_name>/subdomains/mko/;
+    }
+    location ~* .(jpg|jpeg|png|gif|ico|css|js)$ {
+        expires 365d;
+    }
+}
+```
+
+To restart nginx use following command
+
+`# service nginx restart`
