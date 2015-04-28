@@ -1,11 +1,11 @@
 # Welcome to the Mozilla Kerala wiki!
 
 ```
-   ------------      -------------      ---------------      ---------
-   |          |      |   Nginx   |      | NODE SERVER |      |       |
-   | Internet |------| localhost |------|  localhost  |------| Sails |
-   |          |      |  PORT 80  |      |  PORT 8080  |      |       |
-   ------------      -------------      ---------------      ---------
+   ------------      -------------      ---------------      -------------
+   |          |      |   Nginx   |      | NODE SERVER |      |           |
+   | Internet |------| localhost |------|  localhost  |------|   Sails   |
+   |          |      |  PORT 80  |      |  PORT 8080  |      |           |
+   ------------      -------------      ---------------      -------------
 ```
 
 ### Getting Started
