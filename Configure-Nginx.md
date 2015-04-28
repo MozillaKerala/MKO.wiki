@@ -1,24 +1,26 @@
 # Configure Nginx
 
-Nginx will listen to PORT 80 by default. We need configure Nginx to listen to PORTs opened by Node server. To setup the node server, we follow the formal procedure of nginx.
+Nginx will listen to PORT 80 by default. We need configure Nginx to listen to PORTs opened by Node server. To setup the node server, we follow the formal procedures of nginx.
 
 **Note : Following code is working on Centos 6. Please check the code before using it in debian or ubuntu.**
 
-Following is basic Nginx config
+In centos, '/etc/nginx/nginx.conf' is the location of nginx configuration file. 
+
+To edit this file
 
 `# vim /etc/nginx/nginx.conf`
 
-In the file nginx.conf, set worker_process number to number of processor cores available on your system.
+In the file nginx.conf, set **_worker_process_** number to number of processor cores available on your system.
 
 To get the no. of system cores try following command
 
 `# grep processor /proc/cpuinfo | wc -l`
 
-Then set the worker_connection to the value obtained from following command
+Then set the **_worker_connection_** to the value obtained from following command
 
 `# ulimit -n`
 
-To optimize the connection add the following 4 lines inside the http block of nginx.conf ( Comment out keepalive_timeout line if exsits )
+To optimize the connection add the following 4 lines inside the http block of nginx.conf ( Comment out **keepalive_timeout** line if exsits )
 ```
 http{
 
@@ -62,3 +64,5 @@ http{
 ```
 
 Thus general nginx is configured.
+
+**Note : Don't restart server unless the nginx is configured for node server since the configuration uses some node configuration paths**
