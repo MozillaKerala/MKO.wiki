@@ -1,5 +1,4 @@
 # Welcome to the Mozilla Kerala wiki!
-## [Home](https://github.com/MozillaKerala/MKO/wiki)
 ### Getting Started
 1. **[Installing Nginx](https://github.com/MozillaKerala/MKO/wiki/Installing-Nginx)**
 2. **[Configuring Nginx](https://github.com/MozillaKerala/MKO/wiki/Configure-Nginx)**
