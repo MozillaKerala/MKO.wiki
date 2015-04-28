@@ -1,0 +1,1 @@
+The [Mozilla Foundation](https://www.mozilla.org/) invites all others who support the principles of the [Mozilla Manifesto](https://www.mozilla.org/en-US/about/manifesto/) to join with us, and to find new ways to make this vision of the Internet a reality.
