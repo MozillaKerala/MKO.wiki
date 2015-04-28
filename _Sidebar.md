@@ -6,3 +6,4 @@
 4. **[Configure Node Server](https://github.com/MozillaKerala/MKO/wiki/Configure-Node-Server)**
 5. **[Installing Sails](https://github.com/MozillaKerala/MKO/wiki/Installing-Sails)**
 6. **[Configuring Sails](https://github.com/MozillaKerala/MKO/wiki/Configuring-Sails)**
+7. **[Automatic Deploying Configuration](https://github.com/MozillaKerala/MKO/wiki/Automatic-Deploying-Configuration)**
