@@ -11,3 +11,5 @@ Now we need a production node server to run forever. PM2 is the module for this 
 Now we can install sails framework
 
 `# npm -g install sails`
+
+**Note : press Ctrl + D to exit the root user and get back to normal user**
