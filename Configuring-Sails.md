@@ -20,5 +20,20 @@ Start the server in production environment using pm2 module with --prod option
 
 `$ pm2 start app.js --prod`
 
+We need to run this module each time system reboots.
 
-Thi
+For ubuntu users,
+
+`$ pm2 startup ubuntu`
+
+For centos/fedora users,
+
+`$ pm2 startup centos`
+
+This is ask you to run a command with sudo access,
+```
+[PM2] You have to run this command as root. Execute the following command:
+      sudo env PATH=$PATH:/usr/bin pm2 startup centos -u nikz
+```
+
+When we execute that command, the pm2 will get setup for startup at booting.
