@@ -1,6 +1,6 @@
 # Configure Nginx
 
-Nginx with listen to PORT 80 by default. We configure Nginx with proxy to listen to PORTs opened by Node server. To setup the node server, we follow the formal procedure of nginx.
+Nginx will listen to PORT 80 by default. We need configure Nginx to listen to PORTs opened by Node server. To setup the node server, we follow the formal procedure of nginx.
 
 **Note : Following code is working on Centos 6. Please check the code before using it in debian or ubuntu.**
 
