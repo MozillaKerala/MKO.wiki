@@ -5,4 +5,4 @@
 3. **[Installing NodeJS](https://github.com/MozillaKerala/MKO/wiki/Installing-NodeJS)**
 4. **[Configure Node Server]()**
 5. **[Installing Sails]()**
-6. **[Congifuring Sails]()**
+6. **[Configuring Sails]()**
