@@ -39,6 +39,9 @@ server {
     }
 }
 ```
+Before we restart nginx, we need to test the server for configuration errors. Use following command to test nginx configuraiton,
+
+`# nginx -t`
 
 To restart nginx use following command
 
