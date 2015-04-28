@@ -1,4 +1,4 @@
-# Welcome to the Mozilla Kerala wiki!
+# Welcome to the MKO wiki!
 
 ```
    ------------      -------------      ---------------      -------------
